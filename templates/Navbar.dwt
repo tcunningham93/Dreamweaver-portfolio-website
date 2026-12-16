@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>Wild Stack Studio</title>
+<!-- TemplateEndEditable -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link href="CSS/bootstrap-5.3.8.css" rel="stylesheet" type="text/css">
+<link href="../CSS/navFooterstyles.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" -->
+<!-- Add page-specific stylesheets here -->
+<!-- TemplateEndEditable -->
+</head>
+<body>
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">Wild Stack Studio</a>
+      <button type="button" class="navbar-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="navbar-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about_me.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- TemplateBeginEditable name="Main Content" -->
+  <main class="content">
+    Main Content
+  </main>
+  <!-- TemplateEndEditable -->
+<!--Footer -->
+  <footer class="site-footer container-fluid">
+    <div class="footer-overlay">
+      <div class="container footer-inner">
+        <div class="footer-tagline">
+          <p>From concept to code,</p>
+          <p>let's create something exceptional.</p>
+        </div>
+
+ <!-- Middle Row -->
+        <div class="footer-middle">
+          <div class="footer-logo">
+            <a href="index.html">
+              <img src="../images/wildstack-logo.png" alt="Wild Stack Studio Logo">
+            </a>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="index.html" class="footerLink">Home</a>
+            <a href="about_me.html" class="footerLink">About</a>
+            <a href="projects.html" class="footerLink">Projects</a>
+            <a href="contact.html" class="footerLink">Contact</a>
+          </nav>
+
+<!-- Social media Icons -->
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/tamar-cunningham-269570259/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="../images/olinkedin.png" alt="LinkedIn Portfolio" class="socialImg">
+            </a>
+            <a href="https://www.instagram.com/mountains_coffee_adventure/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img src="../images/oinstagram.png" alt="Instagram" class="socialImg">
+            </a>
+            <a href="https://www.facebook.com/tamar.cunningham" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="../images/ofacebook.png" alt="Facebook" class="socialImg">
+            </a>
+          </div>
+        </div>
+
+  <!-- Copyright Bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Wild Stack Studio | Made with recycled pexels.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- TemplateBeginEditable name="JavaScripts" -->
+  <!-- Add page-specific scripts here -->
+  <!-- TemplateEndEditable -->
+</body>
+</html>

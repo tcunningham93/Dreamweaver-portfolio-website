@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en"><!-- InstanceBegin template="/Templates/Navbar.dwt" codeOutsideHTMLIsLocked="false" -->
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- InstanceBeginEditable name="doctitle" -->
+<title>Wild Stack Studio - Contact Me</title>
+<!-- InstanceEndEditable -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+<link href="CSS/bootstrap-5.3.8.css" rel="stylesheet" type="text/css">
+<link href="CSS/navFooterstyles.css" rel="stylesheet" type="text/css">
+<!-- InstanceBeginEditable name="head" -->
+  <link href="CSS/contact_me.css" rel="stylesheet" type="text/css">
+  <meta name="description" content="Wild Sctack Studios - Here you can find various ways to contact me.">
+<!-- InstanceEndEditable -->
+</head>
+<body>
+  <nav class="navbar" aria-label="Primary Navigation">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">Wild Stack Studio</a>
+      <button type="button" class="navbar-toggle" aria-label="Toggle navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="navbar-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about_me.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- InstanceBeginEditable name="Main Content" -->
+  <main class="content">
+    <header class="contact-hero">
+      <div class="container contact-hero-inner py-4 py-md-5">
+        <div class="row justify-content-center text-center">
+          <div class="col-12 col-lg-8">
+            <h1 class="contact-hero-title">Contact Me</h1>
+            <p class="contact-hero-lead">
+              Let&rsquo;s build something awesome together. No matter your reason—from internship opportunities to projects, or just a simple hello—I&rsquo;d be happy to connect. You can reach out using the form below or connect with me directly.
+            </p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="contact-section py-5">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+
+          <!-- Left Column: Direct Contact Info & Socials -->
+          <div class="col-12 col-lg-5">
+            <div class="contact-card">
+              <span class="contact-card-tag">Direct Details</span>
+              <h2 class="contact-card-title">Let&rsquo;s Connect</h2>
+              <p class="contact-card-copy">
+                Thanks for stopping by. I am a web developer with a passion for building thoughtful, user-friendly experiences. No matter the reason for reaching out, I would love to connect.
+              </p>
+
+              <div class="contact-details-list">
+                <div class="contact-item">
+                  <span class="contact-label">Phone</span>
+                  <a href="tel:5635540629" class="contact-value">563-554-0629</a>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label">Email</span>
+                  <a href="mailto:tcunningham1122@gmail.com" class="contact-value">tcunningham1122@gmail.com</a>
+                </div>
+
+                <div class="contact-item">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Muscatine, IA</span>
+                </div>
+              </div>
+
+              <div class="contact-socials-wrap">
+                <span class="contact-social-label">Social Media</span>
+                <div class="contact-social-row">
+                  <a href="https://www.linkedin.com/in/tamar-cunningham-269570259/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <img src="images/olinkedin.png" alt="LinkedIn Portfolio" class="socialImg">
+                  </a>
+                  <a href="https://www.instagram.com/mountains_coffee_adventure/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <img src="images/oinstagram.png" alt="Instagram" class="socialImg">
+                  </a>
+                  <a href="https://www.facebook.com/tamar.cunningham" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                    <img src="images/ofacebook.png" alt="Facebook" class="socialImg">
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <div class="col-12 col-lg-7">
+            <div class="contact-card">
+              <span class="contact-card-tag">Send a Message</span>
+              <h2 class="contact-card-title">Drop Me a Line</h2>
+
+              <!-- Replace action="#" with Formspree / FormSubmit / your PHP handler when ready -->
+              <form id="contactForm" action="#" method="POST" class="contact-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-12 col-md-6">
+                    <label for="senderName" class="form-label">Your Name *</label>
+                    <input type="text" id="senderName" name="name" class="form-control contact-input" placeholder="Jane Doe" required>
+                  </div>
+
+                  <div class="col-12 col-md-6">
+                    <label for="senderEmail" class="form-label">Your Email *</label>
+                    <input type="email" id="senderEmail" name="email" class="form-control contact-input" placeholder="jane@example.com" required>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="inquiryTopic" class="form-label">Subject / Inquiry Type</label>
+                    <select id="inquiryTopic" name="topic" class="form-select contact-input">
+                      <option value="Internship Opportunity">Internship Opportunity</option>
+                      <option value="Website / Front-End Project">Website / Front-End Project</option>
+                      <option value="Collaboration / General Question">Collaboration / General Question</option>
+                    </select>
+                  </div>
+
+                  <div class="col-12">
+                    <label for="senderMessage" class="form-label">Message *</label>
+                    <textarea id="senderMessage" name="message" rows="5" class="form-control contact-input" placeholder="Tell me a little about what you&rsquo;re working on or how we can connect..." required></textarea>
+                  </div>
+
+                  <div class="col-12">
+                    <button type="submit" class="btn-contact-submit">Send Message</button>
+                    <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+<!-- InstanceEndEditable -->
+<!--Footer -->
+  <footer class="site-footer container-fluid">
+    <div class="footer-overlay">
+      <div class="container footer-inner">
+        <div class="footer-tagline">
+          <p>From concept to code,</p>
+          <p>let's create something exceptional.</p>
+        </div>
+
+ <!-- Middle Row -->
+        <div class="footer-middle">
+          <div class="footer-logo">
+            <a href="index.html">
+              <img src="images/wildstack-logo.png" alt="Wild Stack Studio Logo">
+            </a>
+          </div>
+
+          <nav class="footer-nav" aria-label="Footer Navigation">
+            <a href="index.html" class="footerLink">Home</a>
+            <a href="about_me.html" class="footerLink">About</a>
+            <a href="projects.html" class="footerLink">Projects</a>
+            <a href="contact.html" class="footerLink">Contact</a>
+          </nav>
+
+<!-- Social media Icons -->
+          <div class="footer-socials">
+            <a href="https://www.linkedin.com/in/tamar-cunningham-269570259/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <img src="images/olinkedin.png" alt="LinkedIn Portfolio" class="socialImg">
+            </a>
+            <a href="https://www.instagram.com/mountains_coffee_adventure/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <img src="images/oinstagram.png" alt="Instagram" class="socialImg">
+            </a>
+            <a href="https://www.facebook.com/tamar.cunningham" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <img src="images/ofacebook.png" alt="Facebook" class="socialImg">
+            </a>
+          </div>
+        </div>
+
+  <!-- Copyright Bar -->
+        <div class="footer-bottom">
+          <p>&copy; 2026 Wild Stack Studio | Made with recycled pexels.</p>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+
+
+  <!-- InstanceBeginEditable name="JavaScripts" -->
+ <script src="js/popper-2.11.8.min.js"></script>
+  <script src="js/bootstrap-5.3.8.js"></script>
+  <script src="js/navbar_effects.js"></script>
+  <script src="js/contact.js"></script>
+  <!-- InstanceEndEditable -->
+</body>
+<!-- InstanceEnd --></html>
